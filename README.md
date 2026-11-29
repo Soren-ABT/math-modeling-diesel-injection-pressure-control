@@ -37,6 +37,10 @@ python Code/q3.py
 
 三问可分别运行。压力序列表写入 `outputs/q1/`、`outputs/q2/` 和 `outputs/q3/`。第二、三问首次运行需生成凸轮和针阀的数值查找表。
 
+## 贡献者
+
+[@Soren-ABT](https://github.com/Soren-ABT)
+
 ## 许可
 
 本仓库的原创内容采用 [GNU Affero General Public License v3.0](LICENSE)（`AGPL-3.0-only`）。题目材料、题给数据、评述及其他第三方材料的使用条件以各自来源为准。
